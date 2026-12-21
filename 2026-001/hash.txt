@@ -1,0 +1,3 @@
+artificial_psychology_whitepaper.pdf
+
+SHA256: 2eea733eb24c2a17ebdcecbcd200543944e79c61f7f204214743d202bba0ceea
